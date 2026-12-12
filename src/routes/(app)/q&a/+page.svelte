@@ -41,7 +41,7 @@
 		</div>
 		<div class="QandAContainer">
 			<Subtitle as="h2">If we have a problem on the day, who do we contact?</Subtitle>
-			<p>Sonya Tait, at the Hoxton Hotel on <a href="tel:+447570689042">07570689042</a></p>
+			<p>Daisy Ferguson, at the Hoxton Hotel on <a href="tel:+441312972842">+44 131 297 2842</a></p>
 		</div>
 	</Section>
 </PageLayout>
