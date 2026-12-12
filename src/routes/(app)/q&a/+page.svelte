@@ -15,10 +15,6 @@
 <PageLayout title="Q & A" pageLayout="centered">
 	<Section state="centered">
 		<div class="QandAContainer">
-			<Subtitle as="h2">When is the deadline to RSVP</Subtitle>
-			<p>Please RSVP by 30th November</p>
-		</div>
-		<div class="QandAContainer">
 			<Subtitle as="h2">Are kids welcome?</Subtitle>
 			<p>
 				Our wedding is child free with the exception of family. We hope you understand and take the

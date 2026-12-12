@@ -235,7 +235,7 @@
 		{#if $form.acceptance === 'no'}
 			<div>
 				<p>Sad!</p>
-				<p>If your plans change please fill in the form again. You have until the 30th November to RSVP.</p>
+				<p>If your plans change please fill in the form again.</p>
 			</div>
 		{/if}
 	</Form>

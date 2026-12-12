@@ -29,3 +29,4 @@ vite.config.ts.timestamp-*
 src/generated/prisma/*.node
 src/generated/prisma/*.dylib.node
 src/generated/prisma/*.so.node
+.env*
